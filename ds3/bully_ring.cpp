@@ -34,7 +34,7 @@ public:
         for (int i = 0; i < n; i++) {
             nodes.push_back(Node(i));
         }
-
+         
         cout << "Enter current coordinator ID: ";
         cin >> currCoordinator;
     }
@@ -114,7 +114,7 @@ public:
         cout << "Enter current coordinator ID: ";
         cin >> currCoordinator;
     }
-
+                                       
     void conductElection(int initiator) {
         if (initiator < 0 || initiator >= nodes.size()) {
             cout << "Invalid initiator ID!\n";

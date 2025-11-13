@@ -99,7 +99,7 @@ int main(){
 
         part2 = getValue(op1);
         part3= getValue(op2);
-
+  
         if(token.find("(DL,01)") != string::npos){
            cout<<lc<<"\t"<<0<<" "<<0<<" "<<part2<<endl;
             mc<<lc<<"\t"<<0<<" "<<0<<" "<<part2<<endl; 

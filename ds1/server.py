@@ -23,7 +23,7 @@ def main():
     server.bind((HOST, PORT))
     server.listen()
     print(f"[*] Server listening on {HOST}:{PORT}")
-
+    
     try:
         while True:
             conn, addr = server.accept()

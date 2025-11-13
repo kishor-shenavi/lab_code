@@ -68,7 +68,7 @@ bool nextFit(vector<int>& blocks, int process, int pid, int& lastPos) {
         cout << "Process " << pid << " (Size " << process << ") -> Not Allocated (no blocks)\n";
         return false;
     }
-
+      
     // Start search from block after lastPos. If lastPos == -1, start at 0.
     int start = (lastPos + 1) % n;      // safe even if lastPos == -1 because -1+1 == 0
     int checked = 0;
